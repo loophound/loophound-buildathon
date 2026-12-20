@@ -204,7 +204,7 @@ ships.
 
 LoopHound was built during the Fireworks buildathon with an AI coding
 agent: Claude Code connected to Fireworks Nexus, with the open + closed
-model option. The agent wrote most of the code, tests and documentation,
+model option. The agent wrote the code, tests and documentation,
 working from a spec written before the event. The project's definition
 of done asks for lint and strict type checks, tests on Windows and Linux,
 a mutation check on core logic (break the code on purpose and confirm a

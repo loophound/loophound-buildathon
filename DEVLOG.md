@@ -1291,3 +1291,19 @@ The code that guards against them is unchanged. Only comments and this
 log changed (checked line by line in the diff): ruff, format and mypy
 strict clean; pytest 865 passed, 42 skipped on Windows. No code review
 was run, since no code changed.
+
+### Project website redesign (Dec 20 evening)
+
+The site in `docs/` (GitHub Pages) was laid out as one centered block per
+screen, built for presenting rather than reading. It is now a product
+page: hero with the demo next to the install command, a numbers strip, a
+clickable four-stage walkthrough of the Dec 19 scan, a toggle between the
+two result sets, the real-run terminal output with a report screenshot
+that enlarges on click, a getting-started guide (install, scan, read the
+report, options), and an FAQ. Every number and claim on it comes from the
+README, the CLI defaults (`cli.py`, `scan.py`, `model.py`), the exit codes
+in `report.py`, `action.yml` or a saved run. Arrow-key section jumps and
+the part marker now run only with `?demo`; the FAQ is hidden there.
+Checked: `node --check` on the scripts, renders at 1440 px, 1536x864
+(`?demo`) and a true 390 px phone viewport (an iframe, since headless Edge
+will not open a window that narrow), and a code review with no findings.
