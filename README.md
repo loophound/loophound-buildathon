@@ -1,3 +1,9 @@
+> **Read-only record.** This repository keeps LoopHound as submitted to the
+> Fireworks buildathon in December 2026. LoopHound is now developed at
+> [loophound/loophound](https://github.com/loophound/loophound)
+> (`pip install loophound`). To install this submitted version:
+> `pip install "git+https://github.com/loophound/loophound-buildathon@v0.1.0"`
+
 <p align="center"><img src="assets/logo.svg" width="160" alt="LoopHound logo: a three-headed puppy, one head sniffing the ground"></p>
 
 # LoopHound
